@@ -1,0 +1,6 @@
+{
+  "name": "Mantu Assistant",
+  "description": "Mantu Assistant (Developed by Mantu) — Dark futuristic HUD native Android voice assistant with wake phrase detection, English/Kannada STT & TTS, local device controls, and Gemini REST API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

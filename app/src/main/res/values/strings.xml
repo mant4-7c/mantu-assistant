@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mantu Assistant</string>
+    <string name="app_credit">(Developed by Mantu)</string>
+    <string name="app_full_title">Mantu Assistant (Developed by Mantu)</string>
+    <string name="default_user_name">Mantu</string>
+    <string name="technical_panel_title">Technical Team Control Panel</string>
+    <string name="technical_panel_button">Technical Panel</string>
+    <string name="login_headline">SYSTEM ACCESS // IDENTITY</string>
+    <string name="login_subtitle">Enter operator designation to initialize your personalized voice HUD.</string>
+    <string name="login_name_label">Your Name</string>
+    <string name="login_name_placeholder">e.g. Ravi, Priya, Mantu</string>
+    <string name="login_initialize_cta">Initialize Assistant</string>
+    <string name="login_skip_cta">Skip / Use Default</string>
+    <string name="wake_phrase_display">Hey Mantu Assistant</string>
+    <string name="input_placeholder">Ask Mantu Assistant or type a command…</string>
+    <string name="cd_mic_button">Activate voice input</string>
+    <string name="cd_stop_speaking">Stop voice playback</string>
+    <string name="cd_toggle_mute">Toggle voice mute</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_open_technical_panel">Open Technical Team Control Panel</string>
+    <string name="cd_user_avatar">Assistant operator profile avatar</string>
+    <string name="cd_close_panel">Close Technical Team Control Panel</string>
+    <string name="cd_replay_message">Speak message aloud</string>
+    <string name="cd_toggle_language">Switch between English and Kannada</string>
+    <string name="quick_action_set_alarm">Set Alarm</string>
+    <string name="quick_action_toggle_flashlight">Toggle Flashlight</string>
+    <string name="quick_action_check_weather">Check Weather</string>
+    <string name="quick_action_system_settings">System Settings</string>
+</resources>
